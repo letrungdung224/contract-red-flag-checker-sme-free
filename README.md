@@ -20,3 +20,8 @@ Read a business contract and surface red flags by severity with questions to ask
 - Pre-signing checklist
 
 MIT licence. Contributions welcome — see CONTRIBUTING.md.
+
+## Download
+
+`GITHUB-CONTRACT-RED-FLAG-CHECKER-SME-FREE-V1-1-3.zip` — the current free package (v1.1.3, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
